@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="SamosaFiles — compress images and PDFs in your browser">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1917"/>
+      <stop offset="1" stop-color="#292524"/>
+    </linearGradient>
+    <linearGradient id="samosa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.55" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#c2410c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#f97316" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <circle cx="235" cy="140" r="230" fill="url(#glow)"/>
+
+  <g transform="translate(112,62)">
+    <path d="M100 8 C112 8 120 16 127 28 L178 124 C187 141 179 156 160 156 L40 156 C21 156 13 141 22 124 L73 28 C80 16 88 8 100 8 Z"
+          fill="url(#samosa)" stroke="#7c2d12" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M56 88 L88 88 M112 88 L144 88" stroke="#1c1917" stroke-width="9" stroke-linecap="round"/>
+    <path d="M88 88 C96 98 104 98 112 88" fill="none" stroke="#1c1917" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="72" cy="126" r="3.4" fill="#7c2d12" opacity="0.55"/>
+    <circle cx="100" cy="134" r="3.4" fill="#7c2d12" opacity="0.55"/>
+    <circle cx="128" cy="126" r="3.4" fill="#7c2d12" opacity="0.55"/>
+  </g>
+
+  <text x="300" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="800" fill="#fafaf9">Samosa<tspan fill="#fb923c">Files</tspan></text>
+  <text x="303" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#a8a29e">compress images &amp; PDFs to a target size</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">
+    <rect x="303" y="196" width="126" height="36" rx="18" fill="#292524" stroke="#44403c"/>
+    <text x="366" y="220" text-anchor="middle" fill="#fb923c">No uploads</text>
+
+    <rect x="441" y="196" width="130" height="36" rx="18" fill="#292524" stroke="#44403c"/>
+    <text x="506" y="220" text-anchor="middle" fill="#e7e5e4">20 KB → 1 MB</text>
+
+    <rect x="583" y="196" width="200" height="36" rx="18" fill="#292524" stroke="#44403c"/>
+    <text x="683" y="220" text-anchor="middle" fill="#e7e5e4">JPG · PNG · WebP · PDF</text>
+
+    <rect x="795" y="196" width="86" height="36" rx="18" fill="#292524" stroke="#44403c"/>
+    <text x="838" y="220" text-anchor="middle" fill="#e7e5e4">MIT</text>
+  </g>
+
+  <text x="303" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#78716c">samosafiles.vercel.app</text>
+</svg>

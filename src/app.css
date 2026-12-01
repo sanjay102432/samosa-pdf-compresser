@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-samosa-50: #fff7ed;
+  --color-samosa-100: #ffedd5;
+  --color-samosa-200: #fed7aa;
+  --color-samosa-300: #fdba74;
+  --color-samosa-400: #fb923c;
+  --color-samosa-500: #f97316;
+  --color-samosa-600: #ea580c;
+  --color-samosa-700: #c2410c;
+  --color-samosa-800: #9a3412;
+  --color-samosa-900: #7c2d12;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #fbf8f4;
+  color: #1c1917;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #fed7aa;
+  color: #7c2d12;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}

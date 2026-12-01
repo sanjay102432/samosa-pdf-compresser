@@ -1,0 +1,10 @@
+{
+  "name": "SamosaFiles",
+  "short_name": "SamosaFiles",
+  "description": "Compress images and PDFs to a target size in your browser.",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#f97316",
+  "background_color": "#fbf8f4",
+  "icons": []
+}

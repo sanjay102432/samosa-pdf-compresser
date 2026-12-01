@@ -1,0 +1,18 @@
+# Keep text files LF in the repository so scripts and CI behave the same on
+# every platform. Windows batch files stay CRLF.
+* text=auto eol=lf
+
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+
+# Binary assets — never convert line endings.
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.webp          binary
+*.gif           binary
+*.ico           binary
+*.zip           binary
+*.pdf           binary
+*.woff          binary
+*.woff2         binary
